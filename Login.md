@@ -1,4 +1,9 @@
+```json
 Method: Post
+Headers:
+Accept: application/json
+Content-Type: application/json
+
 Url Example: http://127.0.0.1:3333/api/v1/login
 
 Payload Example:
@@ -31,3 +36,4 @@ Error Response Example:
   "status": "error",
   "title": "ValidationFailed"
 }
+```
